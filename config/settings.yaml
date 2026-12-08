@@ -1,0 +1,13 @@
+project:
+  name: NeuroTrace
+  version: 0.1.0
+  random_seed: 42
+
+data:
+  atlas: desikan_killiany
+  expression_source: allen_human_brain_atlas
+
+analysis:
+  hemisphere: no_mirroring
+  missing_data_policy: exclude_regions_without_expression
+  multiple_testing_method: fdr_bh
