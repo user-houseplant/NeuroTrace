@@ -5,3 +5,4 @@ requests==2.32.4
 nilearn==0.12.1
 neuromaps==0.0.7
 nibabel==5.2.1
+abagen @ git+https://github.com/rmarkello/abagen.git@dc4a007e4e902e51f97251390c8d1bbf7e58c6d3
